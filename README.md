@@ -1,7 +1,7 @@
 # pwm
 
 # I. Description:
-General class for Pwm.
+General class for pwm.
 
 # II. Assumptions:
 - The assumptions are in a base project named Template.
